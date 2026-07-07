@@ -1,0 +1,72 @@
+:root {
+  --color-background: rgb(255, 255, 255);
+  --color-foreground: rgb(0, 0, 0);
+  --color-primary: #881337;
+  --color-primary-foreground: rgb(255, 255, 255);
+  --color-muted: rgb(226, 232, 240);
+  --color-muted-foreground: rgb(75, 81, 105);
+  --font-sans: "Segoe UI", sans-serif, "Inter";
+  --font-mono: "DM Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  outline: none;
+}
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+#app {
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+.btn {
+  height: 50px;
+  background-color: var(--color-muted);
+  border: 0;
+  border-radius: 5px;
+}
+.btn:active {
+  scale: 0.9;
+}
+.btn.colspan-2 {
+  grid-column: span 2;
+}
+
+.btn.primary {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+.display {
+  border: 2px solid var(--color-muted);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.input {
+  width: 100%;
+  border: none;
+  font-size: 16px;
+}
+
+.output {
+  font-size: 24px;
+  text-align: right;
+}

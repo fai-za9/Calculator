@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>My Calculator</h1>
+      </header>
+
+      <section>
+        <div class="display">
+          <input
+            type="text"
+            id="input"
+            class="input"
+            value="10%2"
+            id="display"
+          />
+          <p id="output" class="output">069</p>
+        </div>
+        <div class="buttons">
+          <button class="btn">(</button>
+          <button class="btn">)</button>
+          <button class="btn primary">CP</button>
+          <button class="btn primary">AC</button>
+          <button class="btn primary">DEL</button>
+          <button class="btn">sin</button>
+          <button class="btn">√</button>
+          <button class="btn">^</button>
+          <button class="btn">%</button>
+          <button class="btn primary">/</button>
+          <button class="btn">cos</button>
+          <button class="btn">7</button>
+          <button class="btn">8</button>
+          <button class="btn">9</button>
+          <button class="btn primary">x</button>
+          <button class="btn">tan</button>
+          <button class="btn">6</button>
+          <button class="btn">5</button>
+          <button class="btn">4</button>
+          <button class="btn primary">-</button>
+          <button class="btn">log</button>
+          <button class="btn">3</button>
+          <button class="btn">2</button>
+          <button class="btn">1</button>
+          <button class="btn primary">+</button>
+          <button class="btn">π</button>
+          <button class="btn">0</button>
+          <button class="btn">.</button>
+          <button class="btn colspan-2 primary">=</button>
+        </div>
+      </section>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.8.1/math.js"></script>
+    <script src="calculator.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
